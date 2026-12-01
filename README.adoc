@@ -23,7 +23,7 @@ Solutions for the https://adventofcode.com/2026/[advent of code] of 2026, this y
 |===
 | Day | Challenge 1 | Challenge 2
 
-|01| |
+|01| 👍 | 👍
 |02| |
 |03| |
 |04| |
