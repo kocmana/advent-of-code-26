@@ -13,6 +13,11 @@ class Parser {
     fun <T> readAndModify(filename: String, modifier: (String) -> T): List<T> =
         readFile(filename).map(modifier)
 
+    fun readToCharList(filename: String): List<Char> =
+        readFile(filename)[0]
+            .asSequence()
+            .toList()
+
     fun readToIntLists(filename: String, splitter: String): List<List<Int>> =
         readFile(filename)
             .asSequence()
